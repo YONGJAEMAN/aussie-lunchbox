@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-22",
-  "woolworthsUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
+  "woolworthsUpdated": "2026-11-29",
   "woolworthsMethod": "Woolworths Australia online price feed, default guest session (fixed SKUs, regular shelf price)",
   "items": [
     {
@@ -36,35 +36,35 @@
       "category": "Produce",
       "unit": "each",
       "note": "Cavendish",
-      "woolworths": 0.72
+      "woolworths": 0.63
     },
     {
       "name": "Carrots (1kg)",
       "category": "Produce",
       "unit": "per kg",
       "note": "",
-      "woolworths": 2.5
+      "woolworths": 2
     },
     {
       "name": "Cherry Tomatoes (250g)",
       "category": "Produce",
       "unit": "per punnet",
       "note": "",
-      "woolworths": 2
+      "woolworths": 3.2
     },
     {
       "name": "Cucumber",
       "category": "Produce",
       "unit": "each",
       "note": "Continental",
-      "woolworths": 1.5
+      "woolworths": 2.9
     },
     {
       "name": "Lettuce",
       "category": "Produce",
       "unit": "each",
       "note": "Iceberg",
-      "woolworths": 4.5
+      "woolworths": 3
     },
     {
       "name": "Sliced Chicken (250g)",
@@ -92,7 +92,7 @@
       "category": "Dairy & Eggs",
       "unit": "per block",
       "note": "Mainland Tasty",
-      "woolworths": 11
+      "woolworths": 9.8
     },
     {
       "name": "Eggs (12-pack)",
