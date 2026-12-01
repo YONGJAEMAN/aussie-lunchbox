@@ -1,6 +1,6 @@
 {
   "_comment": "Weekly supermarket promotions. Schema: data/promotions.types.ts. Aussie(2026-10-30): weeks run Wednesday–Tuesday (Sydney dates). stores.woolworths is written every Wednesday by scripts/update_specials.mjs from the SKUs we track (PINNED_SKUS) — do not hand-edit. stores.coles is added by hand only when the user pastes that week's Coles catalogue; set pricesIngredients one item at a time after checking product and pack size with the user.",
-  "currentWeek": "2026-11-25",
+  "currentWeek": "2026-12-02",
   "weeks": {
     "2026-10-28": {
       "validFrom": "2026-10-28",
@@ -1195,6 +1195,335 @@
         }
       },
       "enteredAt": "2026-11-24T20:07:17.682Z",
+      "aiParsed": false
+    },
+    "2026-12-02": {
+      "validFrom": "2026-12-02",
+      "validUntil": "2026-12-08",
+      "stores": {
+        "woolworths": {
+          "storeName": "Woolworths",
+          "sourceUrl": "https://www.woolworths.com.au/shop/browse/specials",
+          "items": [
+            {
+              "name": "Mr Chen's Bao Buns 16pack",
+              "matchKey": "bao buns",
+              "category": "",
+              "regularPrice": 16,
+              "salePrice": 12,
+              "savings": 4,
+              "savingsPercent": 25,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Bao Buns"
+              ],
+              "sku": "277300"
+            },
+            {
+              "name": "Old El Paso Street Market White Corn Tortilla Taco Wraps 10pack",
+              "matchKey": "corn tortilla",
+              "category": "",
+              "regularPrice": 5,
+              "salePrice": 4,
+              "savings": 1,
+              "savingsPercent": 20,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Corn Tortilla"
+              ],
+              "sku": "169871"
+            },
+            {
+              "name": "Captain's Table Classic Water Crackers 125g",
+              "matchKey": "crackers",
+              "category": "",
+              "regularPrice": 2.2,
+              "salePrice": 1.5,
+              "savings": 0.7,
+              "savingsPercent": 32,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Crackers"
+              ],
+              "sku": "140784"
+            },
+            {
+              "name": "Philadelphia Original Cream Cheese Block 250g",
+              "matchKey": "cream cheese",
+              "category": "",
+              "regularPrice": 5.7,
+              "salePrice": 2.85,
+              "savings": 2.85,
+              "savingsPercent": 50,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Cream Cheese"
+              ],
+              "sku": "48062"
+            },
+            {
+              "name": "Lindt Excellence Dark Chocolate 70% Cocoa Block 100g",
+              "matchKey": "dark chocolate",
+              "category": "",
+              "regularPrice": 8.5,
+              "salePrice": 6.8,
+              "savings": 1.7,
+              "savingsPercent": 20,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Dark Chocolate"
+              ],
+              "sku": "19731"
+            },
+            {
+              "name": "Don Leg Ham Shaved 200g",
+              "matchKey": "ham",
+              "category": "",
+              "regularPrice": 6.6,
+              "salePrice": 5,
+              "savings": 1.6,
+              "savingsPercent": 24,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Ham"
+              ],
+              "sku": "290324"
+            },
+            {
+              "name": "Birch & Waite Greek Lemon Dressing 250mL",
+              "matchKey": "lemon dressing",
+              "category": "",
+              "regularPrice": 6.2,
+              "salePrice": 5.7,
+              "savings": 0.5,
+              "savingsPercent": 8,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Lemon Dressing"
+              ],
+              "sku": "710191"
+            },
+            {
+              "name": "Sandhurst Olives Green Sicilian 280g",
+              "matchKey": "olives",
+              "category": "",
+              "regularPrice": 4.2,
+              "salePrice": 3.5,
+              "savings": 0.7,
+              "savingsPercent": 17,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Olives"
+              ],
+              "sku": "329746"
+            },
+            {
+              "name": "Lemnos Paneer Cheese 200g",
+              "matchKey": "paneer",
+              "category": "",
+              "regularPrice": 8.4,
+              "salePrice": 6.75,
+              "savings": 1.65,
+              "savingsPercent": 20,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Paneer"
+              ],
+              "sku": "185281"
+            },
+            {
+              "name": "Bega Peanut Butter Smooth 375g",
+              "matchKey": "peanut butter",
+              "category": "",
+              "regularPrice": 5.8,
+              "salePrice": 4.5,
+              "savings": 1.3,
+              "savingsPercent": 22,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Peanut Butter"
+              ],
+              "sku": "33605"
+            },
+            {
+              "name": "Passage To Asia Satay Chicken 200g",
+              "matchKey": "peanut sauce",
+              "category": "",
+              "regularPrice": 3.8,
+              "salePrice": 3,
+              "savings": 0.8,
+              "savingsPercent": 21,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Peanut Sauce"
+              ],
+              "sku": "703559"
+            },
+            {
+              "name": "MILKLAB Home Barista Oat Long Life Milk 1L",
+              "matchKey": "plant milk",
+              "category": "",
+              "regularPrice": 5.5,
+              "salePrice": 4.4,
+              "savings": 1.1,
+              "savingsPercent": 20,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Plant Milk"
+              ],
+              "sku": "899852"
+            },
+            {
+              "name": "Cobs Popcorn Sea Salt Gluten Free 80g",
+              "matchKey": "popcorn",
+              "category": "",
+              "regularPrice": 3.5,
+              "salePrice": 3,
+              "savings": 0.5,
+              "savingsPercent": 14,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Popcorn"
+              ],
+              "sku": "377589"
+            },
+            {
+              "name": "Macy and Tailor Oven Baked Pressed Pretzels Sea Salt 180g",
+              "matchKey": "pretzels",
+              "category": "",
+              "regularPrice": 4.8,
+              "salePrice": 3.5,
+              "savings": 1.3,
+              "savingsPercent": 27,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Pretzels"
+              ],
+              "sku": "695577"
+            },
+            {
+              "name": "Healtheries Rice Wheels Chicken Gluten Free Lunchbox Snacks 6pack",
+              "matchKey": "rice wheels",
+              "category": "",
+              "regularPrice": 5,
+              "salePrice": 4.5,
+              "savings": 0.5,
+              "savingsPercent": 10,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Rice Wheels"
+              ],
+              "sku": "116987"
+            },
+            {
+              "name": "Chang's Sesame Oil 150mL",
+              "matchKey": "sesame oil",
+              "category": "",
+              "regularPrice": 5,
+              "salePrice": 4.5,
+              "savings": 0.5,
+              "savingsPercent": 10,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Sesame Oil"
+              ],
+              "sku": "76240"
+            },
+            {
+              "name": "Ocean Blue Smoked Salmon 100g",
+              "matchKey": "smoked salmon",
+              "category": "",
+              "regularPrice": 9,
+              "salePrice": 7,
+              "savings": 2,
+              "savingsPercent": 22,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Smoked Salmon"
+              ],
+              "sku": "345350"
+            },
+            {
+              "name": "Lee Kum Kee Soy Sauce Premium 500mL",
+              "matchKey": "soy sauce",
+              "category": "",
+              "regularPrice": 4.3,
+              "salePrice": 3.7,
+              "savings": 0.6,
+              "savingsPercent": 14,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Soy Sauce"
+              ],
+              "sku": "198763"
+            },
+            {
+              "name": "Passage To Asia Teriyaki Chicken 200g",
+              "matchKey": "teriyaki sauce",
+              "category": "",
+              "regularPrice": 3.8,
+              "salePrice": 3,
+              "savings": 0.8,
+              "savingsPercent": 21,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Teriyaki Sauce"
+              ],
+              "sku": "703375"
+            },
+            {
+              "name": "Don Shaved Turkey 160g",
+              "matchKey": "turkey",
+              "category": "",
+              "regularPrice": 6.6,
+              "salePrice": 5,
+              "savings": 1.6,
+              "savingsPercent": 24,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Turkey"
+              ],
+              "sku": "290982"
+            },
+            {
+              "name": "Double Phoenix Bean Vermicelli Noodles 200g",
+              "matchKey": "vermicelli noodles",
+              "category": "",
+              "regularPrice": 1.85,
+              "salePrice": 1.6,
+              "savings": 0.25,
+              "savingsPercent": 14,
+              "promoType": "sale",
+              "lunchboxFit": "lunchbox",
+              "pricesIngredients": [
+                "Vermicelli Noodles"
+              ],
+              "sku": "103214"
+            }
+          ]
+        }
+      },
+      "enteredAt": "2026-12-01T20:07:14.801Z",
       "aiParsed": false
     }
   }
