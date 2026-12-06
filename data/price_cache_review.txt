@@ -206,12 +206,12 @@
 #      Yoghurt
 
 Apple                    $7.9      Woolworths Royal Gala Apple Punnet
-Avocado                  $3.3      Hass Avocado
+Avocado                  $3.9      Hass Avocado
 Bacon                    $4.4      Woolworths Middle Bacon Middle Cut Rashers
 Bagel                    $5.5      Abe's Bagels The Natural Bagels
 Baking Powder            $5.55     McKenzie's Baking Powder
 Baking Soda              $2.45     Woolworths Essentials Bicarbonate Soda
-Banana                   $0.63     Cavendish Bananas
+Banana                   $0.57     Cavendish Bananas
 Bao Buns                 $16       Mr Chen's Bao Buns
 Basil                    $3.3      Woolworths Green Basil Bunch
 Beef                     $12       Woolworths Lean Beef Strips
@@ -220,30 +220,30 @@ Beef Patty               $7.5      Woolworths 8 Pack Slider Beef Burgers
 Berries                  $7        Woolworths Frozen Mixed Berries
 Black Beans              $2.2      Edgell Black Beans Plant Protein
 Blueberries              $7        Woolworths Frozen Blueberries
-Boiled Egg               $5.7      Woolworths 12 Pack Extra Large Cage Free Eggs
-Boiled Eggs              $5.7      Woolworths 12 Pack Extra Large Cage Free Eggs
+Boiled Egg               $5.6      Woolworths 12 Pack Extra Large Cage Free Eggs
+Boiled Eggs              $5.6      Woolworths 12 Pack Extra Large Cage Free Eggs
 Bread                    $4.6      Tip Top The One White Sandwich Slice Bread Loaf Bakery
 Bread Roll               $3        Woolworths Soft Round Rolls Extra Soft Lunch
 Breadcrumbs              $3.1      Krummies Breadcrumbs
 Breadsticks              $3.5      Vita Vigor Grissini Bread Sticks Grissini Bread Sticks
-Broccoli                 $3.27     Fresh Broccoli
+Broccoli                 $2.61     Fresh Broccoli
 Burger Bun               $2.7      Woolworths Hamburger Buns
 Butter                   $7        Woolworths Salted Butter
 Butter Chicken Sauce     $2.7      Woolworths Butter Chicken Simmer Sauce
 Cabbage                  $2.1      Woolworths Green Cabbage Quarter
 Caesar Dressing          $1.8      Woolworths Caesar Salad Dressing
 Canned Tuna              $1        Woolworths Lemon & Pepper Tuna
-Capsicum                 $3.23     Red Capsicum
-Carrot                   $2        Woolworths Australian Grown Carrots
+Capsicum                 $2.73     Red Capsicum
+Carrot                   $2.5      Woolworths Australian Grown Carrots
 Celery                   $4.9      Woolworths Celery Sticks Punnet
 Cheese                   $6.6      Woolworths Tasty Cheese Block
 Cheese Block             $6.6      Woolworths Tasty Cheese Block
 Cheese Sauce             $1.6      Gravox Cheese Sauce Mix CHEESE
 Cheese Stick             $4.6      Woolworths Natural Cheese Sticks
-Cherry Tomatoes          $3.2      Woolworths Cherry Tomatoes Punnet
+Cherry Tomatoes          $2        Woolworths Cherry Tomatoes Punnet
 Chicken                  $11       Woolworths RSPCA Approved Chicken Breast Fillet
 Chicken Breast           $9.4      Woolworths RSPCA Approved Chicken Breast Fillets
-Chicken Skewers          $7.5      Woolworths 6 Pack Honey Soy Chicken Kebabs
+Chicken Skewers          $8.5      Woolworths 6 Pack Honey Soy Chicken Kebabs
 Chicken Thigh            $9.7      Woolworths RSPCA Approved Chicken Thigh Fillets
 Chicken/Tofu             $9.4      Woolworths RSPCA Approved Chicken Breast Fillets
 Chickpeas                $2.2      Edgell Australian Grown Chickpeas
@@ -267,11 +267,11 @@ Cream Cheese             $5.7      Philadelphia Original Cream Cheese Block
 Cream/Milk               $3.2      Woolworths Thickened Cream
 Croissant                $2.6      Woolworths All Butter Croissants
 Croutons                 $4.8      Praise Caesar Salad Croutons
-Cucumber                 $2.9      Woolworths Continental Cucumbers
+Cucumber                 $1.9      Woolworths Continental Cucumbers
 Cumin                    $2        Woolworths Cumin Ground Ground
 Curry Paste              $2.3      Mr Chen's Thai Red Curry Paste
 Curry Spices             $2.65     Hoyt's Curry Powder Mild
-Dairy-Free Pesto         $4.75     Barilla Basil Pesto Vegan Pasta Sauce
+Dairy-Free Pesto         $5.3      Barilla Basil Pesto Vegan Pasta Sauce
 Dark Chocolate           $8.5      Lindt Excellence Dark Chocolate 70% Cocoa Block
 Dates                    $3        Woolworths Pitted Dates
 Desiccated Coconut       $3.7      McKenzie's Coconut Fine Desiccated
@@ -280,18 +280,18 @@ Dumpling Wrappers        $3.55     Double Merino Pastry Gow Gee
 Edamame                  $7.5      Umami Frozen Edamame Whole Baby Soy Beans
 Egg                      $6.7      Woolworths 12 Pack X Large Free Range Eggs
 Egg (glaze)              $6.7      Woolworths 12 Pack X Large Free Range Eggs
-Eggs                     $5.7      Woolworths 12 Pack Extra Large Cage Free Eggs
+Eggs                     $5.6      Woolworths 12 Pack Extra Large Cage Free Eggs
 Falafel                  $3.4      Kings Falafel Mix
 Feta                     $3        Woolworths Greek Style Fetta
 Flour                    $2.4      Woolworths Essentials Self Raising Flour
-GF Crackers              $4.9      Arnott's Gluten Free Jatz Cracker Biscuits
+GF Crackers              $5.5      Arnott's Gluten Free Jatz Cracker Biscuits
 GF Pasta                 $5.4      Buontempo Gluten Free Pasta Spirals
-GF Sausages              $4.25     Market Value 8 Pack Thin Pork BBQ Sausages
+GF Sausages              $6.5      Woolworths 10 Pack Honey Beef Sausages
 Ginger                   $2.8      Woolworths Crushed Ginger
 Gluten-Free Bread        $5.5      Woolworths Free From Gluten White Bread Loaf
 Gluten-Free Flour        $3.6      Woolworths Free From Gluten Plain Flour
 Golden Syrup             $4.2      CSR Golden Syrup Squeeze
-Grapes                   $9.9      White Seedless Grapes Bag Approx. 900g
+Grapes                   $11.9     White Seedless Grapes Bag Approx. 900g
 Grated Apple             $7.9      Woolworths Royal Gala Apple Punnet
 Ham                      $6.6      Don Leg Ham Shaved
 Ham/Bacon                $6.8      Spam Ham With Real Bacon
@@ -304,7 +304,7 @@ Kidney Beans             $0.95     Woolworths Red Kidney Beans
 Kiwifruit                $7.5      Woolworths Kiwi Fruit Green
 Lemon                    $3.9      The Odd Bunch Lemon Prepacked
 Lemon Dressing           $6.2      Birch & Waite Greek Lemon Dressing
-Lettuce                  $3        Iceberg Lettuce
+Lettuce                  $3.9      Iceberg Lettuce
 Macaroni                 $1        Woolworths Pasta Macaroni
 Mandarin                 $3.9      The Odd Bunch Mandarin Prepacked
 Mango Chutney            $3.6      MasterFoods Mango Chutney Relish
@@ -324,28 +324,28 @@ Oat Cookie               $3.5      Arnott's Cookies Fruit & Oat
 Oil                      $4        Woolworths Canola Oil
 Olive Oil                $14       Woolworths Classic Mediterranean Olive Oil
 Olives                   $4.2      Sandhurst Olives Green Sicilian
-Onion                    $3        Woolworths Onion Brown Bag
-Orange                   $1.49     Orange Navel
+Onion                    $2.5      Woolworths Onion Brown Bag
+Orange                   $1.16     Orange Navel
 Paneer                   $8.4      Lemnos Paneer Cheese
 Parmesan                 $5.4      Woolworths Shredded Parmesan Cheese
 Pasta                    $2.95     San Remo Bows Ties Pasta No 23
 Pasta spirals            $1        Woolworths Pasta Spirals
 Pastry                   $3.8      Woolworths Puff Pastry Sheets
-Pastry Cases             $7        Pampas Shortcrust Pastry 5 Sheets
+Pastry Cases             $6        Pampas Shortcrust Pastry 5 Sheets
 Peanut Butter            $5.8      Bega Peanut Butter Smooth
 Peanut Sauce             $3.8      Passage To Asia Satay Chicken
-Pear                     $1.42     Fresh Packham Pear
+Pear                     $1.13     Fresh Packham Pear
 Peas                     $5.5      Woolworths Frozen Australian Baby Peas
 Pesto                    $1.95     Woolworths Pesto Basil
 Pesto/Mayo               $1.95     Woolworths Pesto Basil
-Pickle                   $4        Fehlbergs Burger Pickles
+Pickle                   $3.2      Fehlbergs Burger Pickles
 Pita Bread               $3.75     MEB Foods Khobz White Pita
 Plain Flour              $2.4      Woolworths Essentials Plain Flour
 Plant Milk               $5.5      MILKLAB Home Barista Oat Long Life Milk
 Popcorn                  $3.5      Cobs Popcorn Sea Salt Gluten Free
 Pork Mince               $7.5      Woolworths Lean Pork Mince
 Pork Shoulder            $9.9      Woolworths Pork Shoulder Roast Boneless Boneless Small
-Potato                   $3.25     Woolworths Washed Potatoes Bag
+Potato                   $2        Woolworths Washed Potatoes Bag
 Pretzels                 $4.8      Macy and Tailor Oven Baked Pressed Pretzels Sea Salt
 Probiotic Drink          $4        Yakult Probiotic Drink Light
 Puff Pastry              $3.8      Woolworths Puff Pastry Sheets
@@ -374,7 +374,7 @@ Soy Sauce                $4.3      Lee Kum Kee Soy Sauce Premium
 Spaghetti                $1        Woolworths Pasta Spaghetti
 Spices                   $2        Woolworths Chilli Ground
 Spinach                  $3.3      Woolworths Baby Leaf Spinach
-Spring Onion             $2.7      Spring Onion Bunch
+Spring Onion             $3        Spring Onion Bunch
 Strawberries             $7        Woolworths Frozen Strawberries
 Sub Roll                 $3.55     Woolworths Jumbo Crusty Long Rolls Crusty Jumbo Long
 Sugar                    $3.5      CSR White Sugar
@@ -398,7 +398,7 @@ Vegemite                 $7.7      Vegemite Spread
 Vegetable Stock          $2        Woolworths Vegetable Liquid Stock
 Veggie Straws            $4        Infuzions Veggie Straws Sour Cream & Herb
 Vermicelli Noodles       $1.85     Double Phoenix Bean Vermicelli Noodles
-Watermelon               $5.5      Woolworths Red Watermelon Cut Quarter
+Watermelon               $7.7      Woolworths Red Watermelon Cut Quarter
 Wholegrain Crackers      $1        Woolworths Multigrain Brown Rice Crackers
 Yeast                    $4.8      Lowan Yeast Dried Instant
 Yoghurt                  $4.2      Woolworths Natural Greek Style Yoghurt
